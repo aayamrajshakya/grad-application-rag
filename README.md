@@ -1,5 +1,7 @@
 # Graduate Application RAG
 
+[![gitcgr](https://gitcgr.com/badge/aayamrajshakya/grad-app-rag.svg)](https://gitcgr.com/aayamrajshakya/grad-app-rag)
+
 > [!NOTE]
 > `deps.txt` contains general dependencies w/o version constraints, while `hard_deps.txt` includes strictly version-pinned dependencies. As such, the latter is more reliable.
 
